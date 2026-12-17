@@ -1,1 +1,1 @@
-{"created_at":"2026-12-17T12:40:58.715037Z","driver":"apg","elapsed":"PT4.736536S","strategy":"drain","github_ref_name":"main","queued":0,"rate":10556.237723095528,"steps":50000}
+{"created_at":"2026-12-17T12:41:26.410665Z","driver":"apg","elapsed":"PT32.926328S","strategy":"throughput","github_ref_name":"main","queued":510,"rate":5263.872737215634,"steps":173320}
